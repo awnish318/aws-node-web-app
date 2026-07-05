@@ -69,4 +69,19 @@ npm run start
 
 > NOTE - We will have to edit the **inbound rules** in the security group of our EC2, in order to allow traffic from our particular port
 
+## 🌐 Live Deployment Proof
+
+### 1. Web Application UI
+![Live Website Preview](images/web-ui.png)
+*The front-end interface actively serving traffic from the EC2 server.*
+
+### 2. EC2 Server Status via SSH
+![SSH Terminal Session](images/terminal-ssh.png)
+*Node.js runtime environment running logs active on Ubuntu.*
+
+### 3. AWS Console Infrastructure
+![AWS EC2 Instance Running](images/aws-ec2-dashboard.png)
+*Active t2.micro instance hosting the node application within the public subnet.*
+
+
 ### Project is deployed on AWS 🎉
